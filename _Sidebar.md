@@ -1,7 +1,7 @@
 ## 👨‍💻기술 문서
+- [Entity에서의 무분별한 Setter 사용 금지](https://github.com/Breaking-Dope/breaking-backend/wiki/Entity%EC%97%90%EC%84%9C%EC%9D%98-%EB%AC%B4%EB%B6%84%EB%B3%84%ED%95%9C-Setter-%EC%82%AC%EC%9A%A9-%EA%B8%88%EC%A7%80.)
+- [디자인 패턴 및 원칙](https://github.com/Breaking-Dope/breaking-backend/wiki/%EB%94%94%EC%9E%90%EC%9D%B8-%ED%8C%A8%ED%84%B4-%EB%B0%8F-%EC%9B%90%EC%B9%99)
+- [애매한 HTTP 상태코드에 대한 정리](https://github.com/Breaking-Dope/breaking-backend/wiki/%EC%95%A0%EB%A7%A4%ED%95%9C-HTTP-%EC%83%81%ED%83%9C%EC%BD%94%EB%93%9C%EC%97%90-%EB%8C%80%ED%95%9C-%EC%A0%95%EB%A6%AC)
 
-## 💬회고
-
-## ✒회의록
-
-## 스프린트 회고록
+## 스프린트 회고
+- [Sprint 1](https://github.com/Breaking-Dope/breaking-backend/wiki/Sprint-1)

@@ -4,12 +4,12 @@ something📅 기간
 
 Q. 이번 스프린트 무엇을 했는가
 
-RDBMS Schema 설계에 따른 엔티티 객체 생성
-Rest API Sheet 보완
-스프링 시큐리티 접목
-JWT 엑세스 토큰 발행 
-Oauth2 로그인 컨트롤러 구현 - 구글, 카카오
-회원가입 및 게시글 업로드 구현 중
+- RDBMS Schema 설계에 따른 엔티티 객체 생성
+- Rest API Sheet 보완
+- 스프링 시큐리티 접목
+- JWT 엑세스 토큰 발행 
+- Oauth2 로그인 컨트롤러 구현 - 구글, 카카오
+- 회원가입 및 게시글 업로드 구현 중
 
 
 Q. 프로젝트 진행하며 좋았던 점
@@ -36,6 +36,6 @@ Q. 이번 스프린트의 특별한 경험
 
 Q. 다음 스프린트에는 무엇을 할까
 
-Refresh Token 구현
-Logout 구현
-게시글 CRUD 구현
+- Refresh Token 구현
+- Logout 구현
+- 게시글 CRUD 구현

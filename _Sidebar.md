@@ -6,3 +6,4 @@
 - [ JWT(Json Web Token)](https://github.com/Breaking-Dope/breaking-backend/wiki/JWT)
 ## 🏃‍♀️스프린트 회고
 - [Sprint 1](https://github.com/Breaking-Dope/breaking-backend/wiki/Sprint-1)
+- [Sprint 2](https://github.com/Breaking-Dope/breaking-backend/wiki/🏃%E2%80%8D♀%EF%B8%8F-Sprint-2)

@@ -4,6 +4,8 @@
 - [애매한 HTTP 상태코드에 대한 정리](https://github.com/Breaking-Dope/breaking-backend/wiki/%EC%95%A0%EB%A7%A4%ED%95%9C-HTTP-%EC%83%81%ED%83%9C%EC%BD%94%EB%93%9C%EC%97%90-%EB%8C%80%ED%95%9C-%EC%A0%95%EB%A6%AC)
 - [JWT(Json Web Token)에 대해 알아보자.](https://github.com/Breaking-Dope/breaking-backend/wiki/JWT(Json-Web-Token)%EC%97%90-%EB%8C%80%ED%95%B4-%EC%95%8C%EC%95%84%EB%B3%B4%EC%9E%90.)
 - [ JWT(Json Web Token)](https://github.com/Breaking-Dope/breaking-backend/wiki/JWT)
+- [예외처리 가이드](https://github.com/Breaking-Dope/breaking-backend/wiki/%EC%98%88%EC%99%B8%EC%B2%98%EB%A6%AC-%EA%B0%80%EC%9D%B4%EB%93%9C)
+
 ## 🏃‍♀️스프린트 회고
 - [Sprint 1](https://github.com/Breaking-Dope/breaking-backend/wiki/Sprint-1)
 - [Sprint 2](https://github.com/Breaking-Dope/breaking-backend/wiki/🏃%E2%80%8D♀%EF%B8%8F-Sprint-2)

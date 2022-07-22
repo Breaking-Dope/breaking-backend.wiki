@@ -8,7 +8,7 @@
 
 ## 🏃‍♀️스프린트 회고
 - [Sprint 1](https://github.com/Breaking-Dope/breaking-backend/wiki/Sprint-1)
-- [Sprint 2](https://github.com/Breaking-Dope/breaking-backend/wiki/🏃%E2%80%8D♀%EF%B8%8F-Sprint-2)
+- [Sprint 2](https://github.com/Breaking-Dope/breaking-backend/wiki/Sprint-2)
 - [Sprint 3](https://github.com/Breaking-Dope/breaking-backend/wiki/Sprint-3)
-- [Sprint 4]()
-- [Sprint 5](https://github.com/Breaking-Dope/breaking-backend/wiki/%F0%9F%8F%83%E2%80%8D%E2%99%80%EF%B8%8F-Sprint-5)
+- [Sprint 4](https://github.com/Breaking-Dope/breaking-backend/wiki/Sprint-4)
+- [Sprint 5](https://github.com/Breaking-Dope/breaking-backend/wiki/Sprint-5)

@@ -14,5 +14,6 @@
 - [Sprint 5](https://github.com/Breaking-Dope/breaking-backend/wiki/Sprint-5)
 - [Sprint 6](https://github.com/Breaking-Dope/breaking-backend/wiki/Sprint-6)
 - [Sprint 7](https://github.com/Breaking-Dope/breaking-backend/wiki/Sprint-7)
+- [Sprint 8](https://github.com/Breaking-Dope/breaking-backend/wiki/Sprint-8)
 
 

@@ -5,7 +5,7 @@
 
 <img width="567" alt="스크린샷 2022-08-22 오후 12 14 33" src="https://user-images.githubusercontent.com/62254434/185831493-ca962544-411d-4ccc-b14a-251b67ddaa58.png">
 
-   3. 마지막으로 실행파일을 지정된 디렉토리로 이동시켜 프로젝트와 동기화해야한다.
+    3. 마지막으로 실행파일을 지정된 디렉토리로 이동시켜 프로젝트와 동기화해야한다.
     a.우선 FFmpeg 사이트에 접속하여 아래와 같이 MacOS를 선택하고 'static FFmpeg binaries for macOS 64-bit'로 이동한다.
 <img width="1416" alt="스크린샷 2022-08-22 오후 12 17 08" src="https://user-images.githubusercontent.com/62254434/185831750-fd050672-a75e-44b9-9498-c48f637222fc.png">
 
